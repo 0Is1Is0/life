@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "问题/2025-09-27-我的问题.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "2025-09-27-我的问题"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "问题/2025-09-27-我的问题.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "问题/2025-09-27-我的问题.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "问题/2025-09-27-我的问题.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,13 @@
   },
   "active": "e4cd729a328410ca",
   "lastOpenFiles": [
+    "问题/2025-09-22-究竟想成为一个什么样的人.md",
+    "问题/2025-09-27-我的问题.md",
+    "问题/2025-09-02-个人知识管理系统.md",
+    "问题/2025-08-29-穷困的人生，如何破局，看看DeepSeek怎么回答？.md",
+    "问题/2025-08-28-彻底摆脱NPD母亲.md",
+    "问题/2025-08-26-问题列表.md",
+    "README.md",
     "影视/2015-06-21-肖申克的救赎.md",
     "影视/2013-01-21-谈谈国产电视剧.md",
     "影视/2013-01-21-死亡笔记.md",
@@ -211,13 +218,6 @@
     "写作/2019-05-06-老实人的下场.md",
     "读书/2018-03-31-如何高效学习—读书笔记.md",
     "写作/2018-03-31-如何高效学习—读书笔记.md",
-    "写作/2017-09-12-关于本网站logo的说明.md",
-    "读书/2017-09-05-你的灯还亮着吗—读书笔记.md",
-    "写作/2017-09-05-你的灯还亮着吗—读书笔记.md",
-    "读书/2017-08-26-如何阅读一本书—读书笔记.md",
-    "写作/2017-08-26-如何阅读一本书—读书笔记.md",
-    "读书/2017-07-30-史蒂夫乔布斯传—读书笔记.md",
-    "读书/2017-02-03-穆斯林的葬礼读后感.md",
     "时政",
     "新建文件夹",
     "搞钱",
